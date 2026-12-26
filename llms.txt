@@ -19,6 +19,7 @@ Key facts:
 
 ## Pages
 - [Office Budget Calculator](https://officebudgetcalculator.com/): compare buy, rent-to-own, subscription, and used furniture costs
+- [Office Move-In Plan Quiz](https://officebudgetcalculator.com/quiz/): 8 questions for a personalized timeline, furniture path, and budget guide
 - [Office Furniture Cost per Square Foot](https://officebudgetcalculator.com/office-furniture-cost-per-square-foot/)
 - [Services](https://officebudgetcalculator.com/services/)
 - [Office Furniture Catalog](https://officebudgetcalculator.com/store/): browse furniture examples with no prices listed

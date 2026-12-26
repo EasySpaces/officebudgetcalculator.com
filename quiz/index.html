@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Office Move-In Plan Quiz | OfficeBudgetCalculator.com</title>
+  <meta name="description" content="Answer 8 quick questions to get your Office Move-In Plan: timeline, space steps, furniture path, and budget guide from Easy Spaces." />
+  <link rel="canonical" href="https://officebudgetcalculator.com/quiz/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://officebudgetcalculator.com/quiz/" />
+  <meta property="og:title" content="Office Move-In Plan Quiz | OfficeBudgetCalculator.com" />
+  <meta property="og:description" content="Answer 8 quick questions to get your Office Move-In Plan: timeline, space steps, furniture path, and budget guide from Easy Spaces." />
+  <meta property="og:image" content="https://officebudgetcalculator.com/assets/og-image.jpg?v=2" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Easy Spaces logo: Furnish Your Growth" />
+  <meta property="og:site_name" content="Easy Spaces" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Office Move-In Plan Quiz | OfficeBudgetCalculator.com" />
+  <meta name="twitter:description" content="Answer 8 quick questions to get your Office Move-In Plan: timeline, space steps, furniture path, and budget guide from Easy Spaces." />
+  <meta name="twitter:image" content="https://officebudgetcalculator.com/assets/og-image.jpg?v=2" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="icon" href="/assets/favicon-192.png" sizes="192x192" type="image/png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="stylesheet" href="/assets/quiz.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Office Move-In Plan Quiz",
+    "url": "https://officebudgetcalculator.com/quiz/",
+    "description": "Answer 8 quick questions to get your Office Move-In Plan: timeline, space steps, furniture path, and budget guide from Easy Spaces.",
+    "isPartOf": { "@id": "https://officebudgetcalculator.com/#website" },
+    "publisher": { "@id": "https://officebudgetcalculator.com/#organization" }
+  }
+  </script>
+</head>
+<body>
+  <header class="quiz-header">
+    <div class="quiz-header-inner">
+      <a class="quiz-logo" href="/" aria-label="Easy Spaces home">
+        <picture>
+          <source srcset="/assets/easy-spaces-logo.webp" type="image/webp" />
+          <img src="/assets/easy-spaces-logo.png" alt="Easy Spaces, Furnish Your Growth" width="150" height="56" />
+        </picture>
+      </a>
+      <p class="quiz-header-note">Office Move-In Plan</p>
+    </div>
+  </header>
+
+  <main class="quiz-main">
+    <div class="quiz-card">
+      <div class="progress-wrap" id="progress-wrap" hidden>
+        <div class="progress-meta">
+          <span id="progress-label">Question 1 of 8</span>
+          <span>Office Move-In Plan</span>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+
+      <section class="screen is-active" id="screen-opening" aria-labelledby="opening-hook">
+        <p class="kicker">Easy Spaces</p>
+        <h1 class="hook" id="opening-hook">You rent your office. You should rent your furniture.</h1>
+        <p class="subhead">Get your Office Move-In Plan.</p>
+        <p class="support">Answer a few quick questions. See your timeline, your furniture path, and your budget range.</p>
+        <button type="button" class="primary-btn" id="start-plan">Start my plan</button>
+      </section>
+
+      <section class="screen" id="screen-question" aria-live="polite"><div id="question-root"></div></section>
+
+      <section class="screen" id="screen-contact">
+        <h1 class="question-text">Your Office Move-In Plan is ready. Where should we send it?</h1>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="contact-first">First name</label>
+            <input id="contact-first" name="first_name" type="text" autocomplete="given-name" required />
+          </div>
+          <div class="field">
+            <label for="contact-email">Work email</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="field">
+            <label for="contact-phone">Phone</label>
+            <input id="contact-phone" name="phone" type="tel" autocomplete="tel" required />
+          </div>
+          <div class="field">
+            <label for="contact-company">Company</label>
+            <input id="contact-company" name="company" type="text" autocomplete="organization" required />
+          </div>
+          <p class="form-note">We'll send your Office Move-In Plan here and use it if you book a call.</p>
+          <p class="field-error" id="contact-error" hidden></p>
+          <div class="nav-row">
+            <button type="button" class="back-btn" id="contact-back">Back</button>
+            <button type="submit" class="primary-btn">See my Office Move-In Plan</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="screen" id="screen-plan">
+        <div id="plan-root"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="quiz-footer">
+    <div class="quiz-footer-inner">
+      <p><a href="/">Office Budget Calculator</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms</a></p>
+    </div>
+  </footer>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', 'G-3MG1RK27XV');
+    (function () {
+      var ga = document.createElement('script');
+      ga.async = true;
+      ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-3MG1RK27XV';
+      document.head.appendChild(ga);
+    })();
+  </script>
+  <script src="/assets/quiz.js"></script>
+</body>
+</html>
