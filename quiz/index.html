@@ -30,12 +30,34 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Office Move-In Plan Quiz",
-    "url": "https://officebudgetcalculator.com/quiz/",
-    "description": "Answer 8 quick questions to get your Office Move-In Plan: timeline, space steps, furniture path, and budget guide from Easy Spaces.",
-    "isPartOf": { "@id": "https://officebudgetcalculator.com/#website" },
-    "publisher": { "@id": "https://officebudgetcalculator.com/#organization" }
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://officebudgetcalculator.com/quiz/#webpage",
+        "name": "Office Move-In Plan Quiz",
+        "url": "https://officebudgetcalculator.com/quiz/",
+        "description": "Answer 8 quick questions to get your Office Move-In Plan: timeline, space steps, furniture path, and budget guide from Easy Spaces.",
+        "isPartOf": { "@id": "https://officebudgetcalculator.com/#website" },
+        "publisher": { "@id": "https://officebudgetcalculator.com/#organization" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://officebudgetcalculator.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Office Move-In Plan Quiz",
+            "item": "https://officebudgetcalculator.com/quiz/"
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>

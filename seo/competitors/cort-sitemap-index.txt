@@ -1,0 +1,3 @@
+https://www.cort.com/sitemap/detail0.xml
+https://www.cort.com/sitemap/navigation0.xml
+https://www.cort.com/sitemap/staticpage0.xml
