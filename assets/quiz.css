@@ -293,6 +293,14 @@ h1:focus,
 
 .field-error { color: #9B2C2C; margin-top: 0.25rem; }
 
+.hp-field {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
 .plan-top h1 {
   font-family: 'Barlow', 'Barlow Fallback', sans-serif;
   font-weight: 900;

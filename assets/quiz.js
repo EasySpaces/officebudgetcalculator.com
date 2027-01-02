@@ -5,10 +5,10 @@
   var CALENDLY_BASE = 'https://calendly.com/interioravenue/15-minute-office-budget-call';
   var DEFAULT_LEASE_TERM = '60-month term';
 
-  // Leave endpoint empty until spacesbyai.com CRM is ready. The quiz still
+  // Quiz leads go to the spacesbyai.com CRM for review. The quiz still
   // shows the plan if this hook is unset or the POST fails.
   window.EASY_SPACES_QUIZ_CRM = window.EASY_SPACES_QUIZ_CRM || {
-    endpoint: '',
+    endpoint: 'https://spacesbyai.com/api/leads/quiz',
     headers: { 'Content-Type': 'application/json' }
   };
 
@@ -332,14 +332,18 @@
 
   function crmPayload() {
     var answers = state.answers;
+    var honeypot = $('contact-website');
     return {
       source: 'officebudgetcalculator.com/quiz',
       offer: 'Office Move-In Plan',
       submitted_at: new Date().toISOString(),
+      source_page: window.location.href,
+      name: state.contact.first_name,
       first_name: state.contact.first_name,
       email: state.contact.email,
       phone: state.contact.phone,
       company: state.contact.company,
+      website: honeypot ? String(honeypot.value || '').trim() : '',
       situation: answers.situation,
       need_by: answers.need_by,
       lease_end_window: answers.situation === 'has_space' ? answers.lease_end_window : '',

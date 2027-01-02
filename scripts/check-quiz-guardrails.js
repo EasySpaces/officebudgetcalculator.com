@@ -83,7 +83,7 @@ function loadQuizApi() {
     },
     URL,
     URLSearchParams,
-    location: { search: '' },
+    location: { search: '', href: 'https://officebudgetcalculator.com/quiz/' },
     gtag: () => {},
     fetch: () => Promise.resolve({ ok: true, status: 200 }),
     scrollTo: () => {}
@@ -151,6 +151,11 @@ function testLogic() {
   assert.equal(payload.furniture_path, 'subscription');
   assert.equal(payload.lead_segment, 'hot');
   assert.equal(payload.source, 'officebudgetcalculator.com/quiz');
+  assert.equal(payload.name, 'Olivia');
+  assert.equal(payload.source_page, 'https://officebudgetcalculator.com/quiz/');
+  assert.equal(payload.website, '');
+  assert.equal(payload.situation, 'has_space');
+  assert.equal(typeof payload.submitted_at, 'string');
 }
 
 scanCopy();
